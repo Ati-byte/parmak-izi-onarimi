@@ -1,0 +1,11 @@
+# Word geçici dosyaları
+~$*
+*.tmp
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Veri seti (büyük dosyalar)
+data/
+taslak/

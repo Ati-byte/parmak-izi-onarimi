@@ -1,0 +1,5 @@
+Eşikleme,Hatalı piksel (%),Bileşen sayısı
+Tek eşik,3.2,74.9
+Tek eşik + eşitleme,4.0,39.2
+Blok Otsu,4.2,92.2
+Blok Otsu + eşitleme,7.6,54.6
